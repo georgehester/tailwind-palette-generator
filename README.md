@@ -1,0 +1,1 @@
+# Tailwind CSS Palette Generator
